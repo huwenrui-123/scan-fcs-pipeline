@@ -1,0 +1,12 @@
+=== 回收结果 vs ground truth ===
+数据集             q                    判定     模型 tau_rec(ms) tau_true(ms)      R2    采纳
+sample       3.25                usable    exp        9.95        10.00   1.000     是
+negative     0.09    shot-noise limited    g2d       30.00        10.00  -0.919     否
+
+双边增益估计 1.150（真值 1.15）
+ACF G0 0.0200（真值 0.020）；tau 偏差 0.5%
+CCF/ACF 幅度比 0.60（合成设定的共享比例 0.60）
+
+阴性对照：q = 0.092，判定「shot-noise limited」。
+拟合器依然会输出一条曲线，但 R2 为负。这不是模型选错，
+而是数据里没有可供拟合的分子涨落；按判据一律不采纳。

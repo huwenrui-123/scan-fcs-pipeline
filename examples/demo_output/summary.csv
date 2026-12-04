@@ -1,0 +1,3 @@
+﻿dataset,n_samples,mean_counts_per_px,q_median,verdict,accepted,gain_backward_est,acf_model,acf_r2,acf_g0,acf_tau_ms,ccf_model,ccf_g0,ccf_r2,figure,model_table
+sample,400000,156.8150965392412,3.2517345016957666,usable,True,1.1500732064421668,exp,0.9999232313503741,0.02002868996830745,9.951327822200206,exp,0.011931999011378048,0.9998049698346962,acf_ccf_sample.png,"exp: R2=1.000, BIC=-527.2; g2d: R2=0.958, BIC=-356.9"
+negative,400000,157.46742485330745,0.09221730854874077,shot-noise limited,False,1.1504747991234476,g2d,-0.9188557447117005,1.189710401164323e-05,30.0,exp,3.203700825990991e-05,-1.5460004458165342,acf_ccf_negative.png,"exp: R2=-0.922, BIC=-638.6; g2d: R2=-0.919, BIC=-638.7"

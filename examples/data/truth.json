@@ -1,0 +1,32 @@
+{
+  "sample": {
+    "n_cycles": 20000,
+    "points_per_cycle": 10,
+    "mean_counts_green": 180.0,
+    "mean_counts_red": 81.0,
+    "g0": 0.02,
+    "tau_cycles": 5.0,
+    "tau_s": 0.01,
+    "bleach_fraction": 0.25,
+    "backward_gain": 1.15,
+    "backward_shift": 1,
+    "shared_fraction_ccf": 0.6,
+    "cycle_period_s": 0.002,
+    "dwell_s": 0.0001
+  },
+  "negative": {
+    "n_cycles": 20000,
+    "points_per_cycle": 10,
+    "mean_counts_green": 180.0,
+    "mean_counts_red": 81.0,
+    "g0": 0.0,
+    "tau_cycles": 5.0,
+    "tau_s": 0.01,
+    "bleach_fraction": 0.25,
+    "backward_gain": 1.15,
+    "backward_shift": 1,
+    "shared_fraction_ccf": 0.6,
+    "cycle_period_s": 0.002,
+    "dwell_s": 0.0001
+  }
+}
